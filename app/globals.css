@@ -3,3 +3,8 @@
 .box {
   will-change: transform, opacity;
 }
+
+html,
+body {
+  overflow-x: hidden;
+}
